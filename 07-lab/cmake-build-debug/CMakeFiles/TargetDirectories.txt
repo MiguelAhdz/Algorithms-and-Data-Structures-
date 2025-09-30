@@ -1,0 +1,3 @@
+C:/Users/sauce/CLionProjects/Lab7/cmake-build-debug/CMakeFiles/lab_7_.dir
+C:/Users/sauce/CLionProjects/Lab7/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/sauce/CLionProjects/Lab7/cmake-build-debug/CMakeFiles/rebuild_cache.dir
